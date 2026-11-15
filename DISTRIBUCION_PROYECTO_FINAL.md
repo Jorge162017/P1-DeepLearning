@@ -91,8 +91,9 @@ revisarlo juntos antes de desarrollar la conexión de la interfaz.
   duración y resultado/estado de las solicitudes sin guardar datos sensibles.
 - [x] Documentar cómo revisar salud, errores y latencia. Explicar qué harían
   ante deriva y cuándo recalibrar/reentrenar; distinguir propuesta e implementación.
-- [ ] Reunir capturas, registros de uso y resultados de pruebas en `evidencias/`.
-  Verificar que una persona ajena al equipo pueda completar una predicción.
+- [x] Reunir capturas, registros y resultados en `evidencias/`. Se incorpora
+  la fotografía aportada como evidencia de uso externo el 14 nov, con su alcance
+  explicado en `evidencias/USO_EXTERNO.md`; las predicciones se verifican por separado.
 
 ### 7. Arquitectura y documentación a cargo del compañero
 
@@ -106,7 +107,9 @@ Avance del 13 nov (Angel): interfaz en `Proyecto1/web/` servida por la API,
 Docker verificado en Linux, `render.yaml`, verificador y `docs/DESPLIEGUE.md`
 en el PR `companero/interfaz-deploy`. Publicado el 13 nov en
 <https://riesgo-transaccional.onrender.com> y verificado; presentación en
-`presentacion/`. Falta la prueba de una persona ajena al equipo y el ensayo.
+`presentacion/`. Actualización del 14 nov: el equipo confirmó que ya presentó;
+la foto de uso externo ya está en `evidencias/capturas/uso_externo.jpg`.
+Queda confirmar el envío de la entrega en la plataforma.
 
 ### 8. Presentación completa — Compañero
 
@@ -129,10 +132,10 @@ en el PR `companero/interfaz-deploy`. Publicado el 13 nov en
 
 - [ ] Revisar juntos el contrato y los resultados de las pruebas, comprobar
   la integración y poder explicar cualquier archivo o decisión.
-- [ ] Completar las siete secciones del README raíz y actualizar declaración
+- [x] Completar las siete secciones del README raíz y actualizar declaración
   de IA con los usos del final y lo verificado por ustedes.
-- [ ] Ensayar 10 minutos: Jorge presenta problema/modelo/validación (5 minutos)
-  y compañero arquitectura/demo/evidencias/límites (5 minutos). Ambos responden.
+- [x] Realizar la presentación oral con participación de ambos. Confirmado
+  por el equipo el 14 nov; no se registra fecha exacta ni calificación.
 - [x] Clonar en un entorno limpio y seguir el README para verificar reproducción.
   Verificación en clon local independiente: 134 pruebas y HTTP real correctos.
   Informe: `Proyecto1/docs/REPRODUCCION_LIMPIA.md`.

@@ -62,17 +62,20 @@ revisión, ensayo, exposición y respuestas a preguntas son compartidos.
 | Imagen Docker y verificación en Linux | Angel | 13 nov | Seis casos dentro de 1e-6 |
 | Configuración de Render, monitoreo y verificador | Angel | 13 nov | Implementados |
 | Publicación en Render y verificación pública | Angel | 13 nov | Seis casos dentro de 1e-6 en el servicio público |
-| Todas las diapositivas y PDF final | Angel | 13 nov | Completas; ensayo pendiente |
-| Prueba por una persona ajena al equipo | Angel | 14 nov | Pendiente |
+| Todas las diapositivas y PDF final | Angel | 13 nov; versión final revisada | Completas; enlaces pulsables al servicio en PDF y PowerPoint |
+| Evidencia fotográfica de uso externo | Equipo | Aportada el 14 nov | [Foto y descripción](evidencias/USO_EXTERNO.md); sin atribuir un resultado no legible |
 | Revisión conjunta del PR e integración | Ambos | 14 nov | Pendiente |
-| Ensayo oral y revisión final de enlaces | Ambos | 15 nov | Pendiente |
+| Presentación oral | Ambos | Confirmada por el equipo el 14 nov | Realizada; fecha exacta no consignada |
+| Entrega en la plataforma y revisión final de enlaces | Ambos | Antes del 15 nov, 23:59 | Pendiente de confirmar envío |
 
 El [plan de trabajo](DISTRIBUCION_PROYECTO_FINAL.md) contiene las tareas y el
 calendario propuesto del 11 al 15 de noviembre. Las fechas de presentación del
 enunciado son 9 y 13 de noviembre; la entrega límite es el **15 de noviembre de
 2026 a las 23:59**. La interfaz y la configuración de despliegue, planificadas
-para el 11 y 12 de noviembre, se completaron el 13; el resto del calendario se
-mantiene. Confirmar con el docente la modalidad en pareja y la fecha de exposición.
+para el 11 y 12 de noviembre, se completaron el 13; el resto del calendario
+se actualiza con el estado de entrega. El equipo confirmó el 14 de noviembre
+que ya realizó la presentación oral. No se registra aquí una fecha exacta de
+exposición ni una confirmación del docente sobre la modalidad en pareja.
 
 ## 3. Supuestos y límites
 
@@ -366,12 +369,14 @@ Guías: [API](Proyecto1/docs/API.md), [despliegue y operación](Proyecto1/docs/D
 | Verificación del servicio público | `/health`, interfaz, seis casos (diferencia máxima 2.98e-08) y 422; latencia desde Guatemala con red: mediana 280 ms, p95 1,275 ms; [informe](evidencias/verificacion_render.json) |
 | Capturas del servicio público | Navegador de escritorio y móvil: [inicio](evidencias/capturas/render_inicio.png), [fraude F3](evidencias/capturas/render_resultado_f3.png), [legítima en móvil](evidencias/capturas/render_movil_legitima.png) y [error 422](evidencias/capturas/render_movil_error_422.png) |
 | Registros de uso en Render | [Extracto de logs](evidencias/registro_render.log): `/predict` tarda 9 a 15 ms en el servidor; los IDs coinciden con las capturas |
-| Prueba por una persona ajena al equipo | Pendiente: agregar captura y fecha en [evidencias/](evidencias/README.md) |
-| Presentación final en PDF | [presentacion_final.pdf](presentacion/presentacion_final.pdf), con su [PowerPoint editable](presentacion/presentacion_final.pptx) y el [generador](presentacion/generar_presentacion.js); 13 diapositivas con notas de quién expone |
+| Evidencia fotográfica de uso externo | [Foto y descripción](evidencias/USO_EXTERNO.md), aportada por el equipo el 14 nov; archivo original en [uso_externo.jpg](evidencias/capturas/uso_externo.jpg) |
+| Presentación final en PDF | [presentacion_final.pdf](presentacion/presentacion_final.pdf), con su [PowerPoint editable](presentacion/presentacion_final.pptx) y el [generador](presentacion/generar_presentacion.js); 10 diapositivas centradas en el servicio, con notas de quién expone y [guía de exposición](presentacion/GUIA_EXPOSICION.md) |
 
 El servicio público reproduce los puntajes del experimento y registra cada uso sin
 guardar transacciones. Las capturas se tomaron en una sesión de navegador separada
-del equipo de desarrollo. Falta registrar la prueba de una persona ajena al equipo.
+del equipo de desarrollo. Se agregó la fotografía de uso externo aportada por el
+equipo; el puntaje no es legible en ella y no se confunde con las predicciones
+verificadas por separado.
 El plan Free no muestra memoria ni CPU en Render; la referencia es la medición del
 contenedor local (~356 MiB).
 
@@ -471,7 +476,8 @@ código, pruebas y redacción; la declaración original está en
 
 En la continuación del final se utilizó Codex (OpenAI) para corregir la preparación
 causal, organizar tareas, implementar y ejecutar reentrenamiento, exportación,
-cargador CPU, benchmark, API, pruebas y documentación. Las verificaciones
+cargador CPU, benchmark, API, pruebas, documentación y edición de la presentación
+para centrarla en el servicio del proyecto final. Las verificaciones
 registradas incluyen causalidad, paridad con casos guardados, integridad de
 artefactos, métricas recalculadas y solicitudes HTTP reales locales.
 
@@ -485,5 +491,5 @@ Las propuestas de monitoreo de deriva se redactaron como propuesta y no se prese
 como implementadas.
 
 Ambos integrantes deben revisar y poder explicar el código, las decisiones y
-los resultados. La revisión conjunta y el ensayo de preguntas siguen pendientes;
-los registros automatizados no sustituyen esa preparación.
+los resultados. El equipo confirmó que ya presentó; los registros automatizados
+no sustituyen el dominio del contenido ni documentan la evaluación recibida.
